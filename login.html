@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | FreshKart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="login-page">
+    <header class="site-header"><a class="logo" href="index.html"><span>Fresh</span>Kart</a><a class="back-link"
+            href="index.html">← Back to store</a></header>
+    <main class="login-wrap">
+        <section class="login-card">
+            <div class="auth-tabs"><button class="active" data-auth-tab="login">Log in</button><button
+                    data-auth-tab="register">Create account</button></div>
+            <div class="auth-heading">
+                <h1>Welcome to FreshKart</h1>
+                <p>Log in or create an account to shop.</p>
+            </div>
+            <form id="login-form" novalidate><label>Email<input name="email" type="email"
+                        placeholder="you@example.com"></label><small></small><label>Password<input name="password"
+                        type="password" placeholder="Your password"></label><small></small><button class="button"
+                    type="submit">Log in</button></form>
+            <form id="register-form" novalidate hidden><label>Full name<input name="name" type="text"
+                        placeholder="Your full name"></label><small></small><label>Email<input name="email" type="email"
+                        placeholder="you@example.com"></label><small></small><label>Create password<input
+                        name="password" type="password"
+                        placeholder="Minimum 6 characters"></label><small></small><button class="button"
+                    type="submit">Create account</button></form>
+            <p class="hint">Your account and cart are saved only in this browser for this frontend project.</p>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
